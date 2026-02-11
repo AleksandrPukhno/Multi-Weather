@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  margin: 0;
+  border: 25px solid #2b81ac;
+  background: #3399cc;
+
+}
+
+.container {
+  max-width: 1165px;
+  margin: 0 auto;
+  padding-top: 60px;
+
+}
+
+.head {
+  color: rgb(255, 255, 255);
+  font-size: 21px;
+  font-weight: normal;
+}
+
+
+.head h2,
+.head img {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 15px;
+}
+
+.row {
+  text-align: center;
+  font-size: 0;
+  opacity: 0.9;
+}
+
+.weather {
+  display: inline-block;
+  vertical-align: top;
+  width: 25%;
+  border: 2px solid #ffffff;
+  height: 147px;
+  color: #ffffff;
+  padding-top: 45px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.weather:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+.weather span,
+.weather img {
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.weather span:nth-last-of-type(1) {
+  opacity: 0.7;
+}
+
+.lisabon {
+  width: 583px;
+  background-color: #6bb9e0;
+}
+
+.paris {
+  width: 291px;
+  background-color: #33cccc;
+}
+
+.belgrade {
+  width: 291px;
+  background-color: #996699;
+}
+
+.venice {
+  width: 291.25px;
+  background-color: #c24747;
+}
+
+.avive {
+  width: 291.25px;
+  background-color: #e2674a;
+}
+.cair {
+  width: 291.25px;
+  background-color: #ffcc66;
+}
+.new_york {
+  width: 291.25px;
+  background-color: #99cc99;
+}
+
+.delhi {
+  width: 291px;
+  background-color: #669999;
+}
+
+.francisco {
+  width: 583px;
+  background-color: #cc6699;
+}
+
+.tokyo {
+  width: 291px;
+  background-color: #339966;
+}
+
+.sydney {
+  background-color: #666699;
+  width: 1165px;
+}
+
+
+h3 {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 30px 0 60px;
+  font-weight: normal;
+}
